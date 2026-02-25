@@ -1,0 +1,194 @@
+{
+  "kind": "build_request",
+  "title": "Kapil Wagh Automotive Portfolio Website",
+  "projectName": "Kapil Wagh Portfolio",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a full-screen Hero section with Kapil Wagh's name, title ('Software Verification & Validation Engineer | Automotive ECU Specialist'), location (Pune, Maharashtra 411001), phone (+917387366519), email (waghkapil151@gmail.com), and LinkedIn link (https://www.linkedin.com/in/kapilwagh/). Include a smooth scroll-down CTA button and an animated automotive-themed background (e.g., animated circuit board or dashboard HUD overlay).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "KAPIL WAGH",
+          "Pune, Maharashtra 411001 | +917387366519 | waghkapil151@gmail.com | LinkdIn :- https://www.linkedin.com/in/kapilwagh/"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Hero section displays full name, title, location, phone, email, and a clickable LinkedIn link.",
+        "Background features an automotive/circuit-board animated visual.",
+        "A CTA button smoothly scrolls to the next section."
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Create a Professional Summary section that renders the full summary text: 'Results-driven Software Test Engineer specializing in Automotive ECU Validation and Automation Testing with 3 years of experience at KPIT Technologies. Proficient in Python-based test automation, ECU testing, and diagnostic protocol validation (UDS, TCP/IP, Ethernet). Recognized for reducing manual testing effort by 35% through automation and ensuring First Time Right delivery. Adept at collaborating with cross-functional teams to deliver high-quality, defect-free software solutions.' Highlight key stats (3 years, 35% reduction) with an animated counter or styled callout.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Results-driven Software Test Engineer specializing in Automotive ECU Validation and Automation Testing with 3 years of experience"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Summary section displays the full paragraph text.",
+        "Key stats (3 years, 35%) are visually emphasized (e.g., highlighted numbers or animated counters)."
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Create a Skills section organized into six labeled categories with all listed skills: (1) Programming & Automation: Python, Test Automation Frameworks; (2) Automotive & ECU Tools: ECU Test Tool, INCA, Trace32 Debugger, E-Sys Tool, ZEDIS (BMW Database), Test Guide; (3) Protocols & Communication: UDS, CAN, TCP/IP, UDP, Ethernet; (4) Testing & CI/CD: Test Case Design & Execution, Defect Management, Root Cause Analysis, Continuous Integration; (5) Others: Wireshark, Agile/Scrum Methodology, Documentation & Reporting; (6) ALM / DevOps: Jira, CodeBeamer, GitHub, Confluence. Render each skill as a tag/chip. Add a subtle animated progress bar or radial gauge on hover to reinforce the automotive speedometer theme.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Programming & Automation: Python, Test Automation Frameworks",
+          "Automotive & ECU Tools: ECU Test Tool, INCA"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All six skill categories are displayed with their full skill lists.",
+        "Each skill is rendered as a chip/tag.",
+        "An automotive-themed visual (gauge or progress bar) appears on hover or as a decorative element."
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Create an Experience timeline section with three roles at KPIT, displayed in reverse chronological order: (1) Engineer (01/2024 – Current) – BMW IP Next SW Testing, with all 8 bullet points; (2) Trainee Engineer (01/2023 – 01/2024) – BMW IP Next SW Testing, with 2 bullet points; (3) Intern (07/2022 – 01/2023) – KPIT Pune, with 2 bullet points. Use a vertical timeline layout with animated entry on scroll. Each node should have a car/ECU-themed icon.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Engineer 01/2024 to Current",
+          "Trainee Engineer 01/2023 to 01/2024",
+          "Intern 07/2022 to 01/2023"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All three roles are displayed in a vertical timeline with correct dates and all bullet points.",
+        "Timeline entries animate into view on scroll.",
+        "Each timeline node uses an automotive/ECU-themed icon."
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Create an Education section displaying two entries: (1) Bachelor of Technology: Computer Engineering (06/2022) – Dr. Babasaheb Ambedkar Technological University, Raigad, MH, IN; (2) HSC: Science (05/2018) – Jai Hind Et's Zulal Bhilajirao Patil College, Dhule, MH. Display as styled cards.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Bachelor of Technology: Computer Engineering 06/2022",
+          "HSC: Science 05/2018"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Both education entries are displayed with institution name, degree/level, and year.",
+        "Entries are displayed as styled cards."
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Create a Certifications & Awards section displaying three items: (1) Python Certificate from Udemy – 'The Python Bible | Everything You Need to Program in Python'; (2) Distinguished Contributor Award; (3) First Time Right Champion Award. Use a trophy/badge icon style with a highlight or glow effect on each card.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Python certificate from Udemy",
+          "Distinguished Contributor",
+          "First Time Right Champion Award"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All three certifications/awards are displayed with their full names.",
+        "Each item features a trophy or badge icon with a styled highlight or glow."
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Create a Languages section displaying three language proficiency entries: (1) Marathi – First Language / Native; (2) English – B2 Upper Intermediate; (3) Hindi – B2 Upper Intermediate. Render proficiency as a styled bar or circular gauge.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Marathi: First Language",
+          "English: B2",
+          "Hindi: B2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All three languages are listed with their proficiency levels.",
+        "Proficiency is visually represented with a bar or gauge."
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "text": "Apply a cohesive automotive-tech dark theme across the entire portfolio: dark charcoal/near-black base (#0d0d0d or similar), accents in neon amber/orange (#FF6B00 or similar) and steel silver, a monospace or technical sans-serif font for code/technical terms, and a clean geometric sans-serif for body text. Include subtle automotive-inspired dynamic elements: an animated speedometer or tachometer needle widget in the hero or sidebar, a particle/circuit-board background effect, and scroll-triggered reveal animations for all sections. Add a sticky top navigation bar with smooth-scroll links to all sections (Hero, Summary, Skills, Experience, Education, Certifications, Languages).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "make a website more dynamic which has reference to cars as well"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Site uses a dark base with amber/orange and silver accents throughout.",
+        "A sticky navigation bar links to all sections with smooth scrolling.",
+        "Automotive-inspired animated elements (speedometer widget, circuit-board particles) are present.",
+        "All major sections reveal with scroll-triggered animations.",
+        "Typography uses a technical/monospace font for labels and a clean sans-serif for body."
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "text": "Render the hero background image (hero-automotive.png), the skills section background (skills-circuit.png), and the portfolio logo/favicon (portfolio-logo.png) as static assets from frontend/public/assets/generated.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Hero section uses hero-automotive.png as the background or overlay.",
+        "Skills section uses skills-circuit.png as a subtle background texture.",
+        "The site logo/favicon uses portfolio-logo.png."
+      ]
+    }
+  ],
+  "constraints": [
+    "All content must match exactly the resume details provided by the user — no invented or placeholder content.",
+    "LinkedIn URL must open in a new tab: https://www.linkedin.com/in/kapilwagh/",
+    "No backend required — this is a purely static frontend portfolio."
+  ],
+  "nonGoals": [
+    "Contact form with backend message storage.",
+    "User authentication or login.",
+    "Blog or CMS functionality.",
+    "Multi-language i18n support.",
+    "Any data fetched from the Motoko backend."
+  ],
+  "imageRequirements": {
+    "required": [
+      "Dark automotive dashboard background with glowing HUD elements, speedometer dials, and subtle circuit-board traces in neon amber on near-black background (hero-automotive.dim_1920x1080.png)",
+      "Dark circuit-board texture pattern with green/amber trace lines on a very dark background, subtle and low-contrast for use as a section background (skills-circuit.dim_1920x600.png)",
+      "Minimalist automotive ECU chip icon with a stylized 'KW' monogram, neon amber on dark background (portfolio-logo.dim_256x256.png)"
+    ],
+    "edits": []
+  }
+}

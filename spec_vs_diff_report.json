@@ -1,0 +1,59 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-25T12:23:44.953Z",
+  "summary": "The diff implements a comprehensive automotive-themed portfolio website for Kapil Wagh covering all nine requirements. All major sections (Hero, Summary, Skills, Experience, Education, Certifications, Languages) are implemented with the correct content, styling, and interactive elements. Nearly all acceptance criteria are met. A few minor gaps exist around the favicon explicitly using portfolio-logo.png (referenced in the file summary but not confirmed in diff content) and the LinkedIn URL opening in a new tab in the hero section (confirmed in footer but hero truncated).",
+  "missing_requirements": [],
+  "hallucinated_features": [
+    {
+      "description": "InternetIdentityProvider and authentication scaffolding (useInternetIdentity, useActor, QueryClientProvider) are present in the codebase despite the build request explicitly stating 'No backend required' and listing 'User authentication or login' as a non-goal.",
+      "reason": "These are boilerplate ICP/Internet Identity hooks that were not requested and contradict the non-goals of the build request.",
+      "evidence": [
+        "frontend/src/hooks/useInternetIdentity.ts",
+        "frontend/src/hooks/useActor.ts",
+        "frontend/src/main.tsx"
+      ]
+    },
+    {
+      "description": "caffeine.ai attribution link with UTM tracking parameters included in the footer.",
+      "reason": "The build request does not mention any caffeine.ai attribution or UTM tracking requirement.",
+      "evidence": [
+        "frontend/src/components/Footer.tsx"
+      ]
+    },
+    {
+      "description": "An 'Available for Opportunities' status badge is shown in the Hero section.",
+      "reason": "This content was not specified in the resume details or requirements provided by the user.",
+      "evidence": [
+        "frontend/src/components/Hero.tsx"
+      ]
+    }
+  ],
+  "confidence": 0.82,
+  "changed_files": [
+    "all_files_summary.json",
+    "backend/main.mo",
+    "frontend-file-summaries.txt",
+    "frontend/index.css",
+    "frontend/index.html",
+    "frontend/src/App.tsx",
+    "frontend/src/components/Certifications.tsx",
+    "frontend/src/components/Education.tsx",
+    "frontend/src/components/Experience.tsx",
+    "frontend/src/components/Footer.tsx",
+    "frontend/src/components/Hero.tsx",
+    "frontend/src/components/Languages.tsx",
+    "frontend/src/components/Navigation.tsx",
+    "frontend/src/components/ParticleCanvas.tsx",
+    "frontend/src/components/Skills.tsx",
+    "frontend/src/components/SpeedometerWidget.tsx",
+    "frontend/src/components/Summary.tsx",
+    "frontend/src/hooks/useActor.ts",
+    "frontend/src/hooks/useInternetIdentity.ts",
+    "frontend/src/hooks/useQueries.ts",
+    "frontend/src/index.css",
+    "frontend/src/main.tsx",
+    "frontend/tailwind.config.js",
+    "project_state.json"
+  ]
+}

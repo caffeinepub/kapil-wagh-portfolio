@@ -1,0 +1,141 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Portfolio website for Kapil Wagh, a Software Test Engineer specializing in Automotive ECU Validation at KPIT Technologies. The site should be dynamic with automotive/car-themed visuals and animations, showcasing his 3 years of experience, Python automation skills, ECU tools expertise, and achievements.",
+  "architectural_notes": [
+    "Single-page portfolio with smooth scroll navigation",
+    "Automotive/car theme with dynamic animations (speedometer, ECU circuit visuals, driving metaphors)",
+    "Responsive design for mobile and desktop"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Dark automotive dashboard background with glowing HUD elements, speedometer dials, and subtle circuit-board traces in neon amber on near-black background (hero-automotive.dim_1920x1080.png)\n- Dark circuit-board texture pattern with green/amber trace lines on a very dark background, subtle and low-contrast for use as a section background (skills-circuit.dim_1920x600.png)\n- Minimalist automotive ECU chip icon with a stylized 'KW' monogram, neon amber on dark background (portfolio-logo.dim_256x256.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-full-screen-hero-section-with-kapil-wagh-s-name-title-software-verification-validation-engineer-automotive-ecu-specialist-location-pune-maharashtra-411001-phone-917387366519-email-waghkapil151-gmail-com-and-linkedin-link-https-www-linkedin-com-in-kapilwagh-include-a-smooth-scroll-down-cta-button-and-an-animated-automotive-themed-background-e-g-animated-circuit-board-or-dashboard-hud-overlay",
+      "title": "Create a full-screen Hero section with Kapil Wagh's name, title ('Software Verification & Validation Engineer | Automotive ECU Specialist'), location (Pune, Maharashtra 411001), phone (+917387366519), email (waghkapil151@gmail.com), and LinkedIn link (https://www.linkedin.com/in/kapilwagh/). Include a smooth scroll-down CTA button and an animated automotive-themed background (e.g., animated circuit board or dashboard HUD overlay).",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-professional-summary-section-that-renders-the-full-summary-text-results-driven-software-test-engineer-specializing-in-automotive-ecu-validation-and-automation-testing-with-3-years-of-experience-at-kpit-technologies-proficient-in-python-based-test-automation-ecu-testing-and-diagnostic-protocol-validation-uds-tcp-ip-ethernet-recognized-for-reducing-manual-testing-effort-by-35-through-automation-and-ensuring-first-time-right-delivery-adept-at-collaborating-with-cross-functional-teams-to-deliver-high-quality-defect-free-software-solutions-highlight-key-stats-3-years-35-reduction-with-an-animated-counter-or-styled-callout",
+      "title": "Create a Professional Summary section that renders the full summary text: 'Results-driven Software Test Engineer specializing in Automotive ECU Validation and Automation Testing with 3 years of experience at KPIT Technologies. Proficient in Python-based test automation, ECU testing, and diagnostic protocol validation (UDS, TCP/IP, Ethernet). Recognized for reducing manual testing effort by 35% through automation and ensuring First Time Right delivery. Adept at collaborating with cross-functional teams to deliver high-quality, defect-free software solutions.' Highlight key stats (3 years, 35% reduction) with an animated counter or styled callout.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-skills-section-organized-into-six-labeled-categories-with-all-listed-skills-1-programming-automation-python-test-automation-frameworks-2-automotive-ecu-tools-ecu-test-tool-inca-trace32-debugger-e-sys-tool-zedis-bmw-database-test-guide-3-protocols-communication-uds-can-tcp-ip-udp-ethernet-4-testing-ci-cd-test-case-design-execution-defect-management-root-cause-analysis-continuous-integration-5-others-wireshark-agile-scrum-methodology-documentation-reporting-6-alm-devops-jira-codebeamer-github-confluence-render-each-skill-as-a-tag-chip-add-a-subtle-animated-progress-bar-or-radial-gauge-on-hover-to-reinforce-the-automotive-speedometer-theme",
+      "title": "Create a Skills section organized into six labeled categories with all listed skills: (1) Programming & Automation: Python, Test Automation Frameworks; (2) Automotive & ECU Tools: ECU Test Tool, INCA, Trace32 Debugger, E-Sys Tool, ZEDIS (BMW Database), Test Guide; (3) Protocols & Communication: UDS, CAN, TCP/IP, UDP, Ethernet; (4) Testing & CI/CD: Test Case Design & Execution, Defect Management, Root Cause Analysis, Continuous Integration; (5) Others: Wireshark, Agile/Scrum Methodology, Documentation & Reporting; (6) ALM / DevOps: Jira, CodeBeamer, GitHub, Confluence. Render each skill as a tag/chip. Add a subtle animated progress bar or radial gauge on hover to reinforce the automotive speedometer theme.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-an-experience-timeline-section-with-three-roles-at-kpit-displayed-in-reverse-chronological-order-1-engineer-01-2024-current-bmw-ip-next-sw-testing-with-all-8-bullet-points-2-trainee-engineer-01-2023-01-2024-bmw-ip-next-sw-testing-with-2-bullet-points-3-intern-07-2022-01-2023-kpit-pune-with-2-bullet-points-use-a-vertical-timeline-layout-with-animated-entry-on-scroll-each-node-should-have-a-car-ecu-themed-icon",
+      "title": "Create an Experience timeline section with three roles at KPIT, displayed in reverse chronological order: (1) Engineer (01/2024 – Current) – BMW IP Next SW Testing, with all 8 bullet points; (2) Trainee Engineer (01/2023 – 01/2024) – BMW IP Next SW Testing, with 2 bullet points; (3) Intern (07/2022 – 01/2023) – KPIT Pune, with 2 bullet points. Use a vertical timeline layout with animated entry on scroll. Each node should have a car/ECU-themed icon.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-an-education-section-displaying-two-entries-1-bachelor-of-technology-computer-engineering-06-2022-dr-babasaheb-ambedkar-technological-university-raigad-mh-in-2-hsc-science-05-2018-jai-hind-et-s-zulal-bhilajirao-patil-college-dhule-mh-display-as-styled-cards",
+      "title": "Create an Education section displaying two entries: (1) Bachelor of Technology: Computer Engineering (06/2022) – Dr. Babasaheb Ambedkar Technological University, Raigad, MH, IN; (2) HSC: Science (05/2018) – Jai Hind Et's Zulal Bhilajirao Patil College, Dhule, MH. Display as styled cards.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-certifications-awards-section-displaying-three-items-1-python-certificate-from-udemy-the-python-bible-everything-you-need-to-program-in-python-2-distinguished-contributor-award-3-first-time-right-champion-award-use-a-trophy-badge-icon-style-with-a-highlight-or-glow-effect-on-each-card",
+      "title": "Create a Certifications & Awards section displaying three items: (1) Python Certificate from Udemy – 'The Python Bible | Everything You Need to Program in Python'; (2) Distinguished Contributor Award; (3) First Time Right Champion Award. Use a trophy/badge icon style with a highlight or glow effect on each card.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-languages-section-displaying-three-language-proficiency-entries-1-marathi-first-language-native-2-english-b2-upper-intermediate-3-hindi-b2-upper-intermediate-render-proficiency-as-a-styled-bar-or-circular-gauge",
+      "title": "Create a Languages section displaying three language proficiency entries: (1) Marathi – First Language / Native; (2) English – B2 Upper Intermediate; (3) Hindi – B2 Upper Intermediate. Render proficiency as a styled bar or circular gauge.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-cohesive-automotive-tech-dark-theme-across-the-entire-portfolio-dark-charcoal-near-black-base-0d0d0d-or-similar-accents-in-neon-amber-orange-ff6b00-or-similar-and-steel-silver-a-monospace-or-technical-sans-serif-font-for-code-technical-terms-and-a-clean-geometric-sans-serif-for-body-text-include-subtle-automotive-inspired-dynamic-elements-an-animated-speedometer-or-tachometer-needle-widget-in-the-hero-or-sidebar-a-particle-circuit-board-background-effect-and-scroll-triggered-reveal-animations-for-all-sections-add-a-sticky-top-navigation-bar-with-smooth-scroll-links-to-all-sections-hero-summary-skills-experience-education-certifications-languages",
+      "title": "Apply a cohesive automotive-tech dark theme across the entire portfolio: dark charcoal/near-black base (#0d0d0d or similar), accents in neon amber/orange (#FF6B00 or similar) and steel silver, a monospace or technical sans-serif font for code/technical terms, and a clean geometric sans-serif for body text. Include subtle automotive-inspired dynamic elements: an animated speedometer or tachometer needle widget in the hero or sidebar, a particle/circuit-board background effect, and scroll-triggered reveal animations for all sections. Add a sticky top navigation bar with smooth-scroll links to all sections (Hero, Summary, Skills, Experience, Education, Certifications, Languages).",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-render-the-hero-background-image-hero-automotive-png-the-skills-section-background-skills-circuit-png-and-the-portfolio-logo-favicon-portfolio-logo-png-as-static-assets-from-frontend-public-assets-generated",
+      "title": "Render the hero background image (hero-automotive.png), the skills section background (skills-circuit.png), and the portfolio logo/favicon (portfolio-logo.png) as static assets from frontend/public/assets/generated.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Hero section with name, title, contact info, LinkedIn link, and automotive-themed background/animation",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Professional summary section highlighting ECU validation expertise and key achievements",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Skills section organized by categories (Programming, Automotive Tools, Protocols, Testing/CI-CD, ALM/DevOps)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Experience timeline section with 3 roles at KPIT (Engineer, Trainee Engineer, Intern) with detailed bullet points",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Education section with B.Tech and HSC details",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Certifications & Awards section highlighting Python cert, Distinguished Contributor, and First Time Right Champion",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Languages section showing Marathi (native), English (B2), Hindi (B2)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-8",
+      "summary": "Dynamic automotive-themed design with car/ECU references, animations (e.g., speedometer, circuit board, driving visuals)",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Kapil Wagh Portfolio",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

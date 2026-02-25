@@ -1,0 +1,214 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Kapil Wagh Automotive Portfolio Website",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Create full-screen Hero section with contact info, LinkedIn link, smooth-scroll CTA, and animated automotive background",
+      "acceptanceCriteria": [
+        "Hero section displays full name, title, location, phone, email, and a clickable LinkedIn link.",
+        "Background features an automotive/circuit-board animated visual.",
+        "A CTA button smoothly scrolls to the next section."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Hero.tsx",
+          "operation": "create",
+          "description": "Create full-screen Hero component displaying 'Kapil Wagh', title 'Software Verification & Validation Engineer | Automotive ECU Specialist', location 'Pune, Maharashtra 411001', phone '+917387366519', email 'waghkapil151@gmail.com', and LinkedIn link 'https://www.linkedin.com/in/kapilwagh/' (opens in new tab). Include smooth-scroll CTA button targeting the next section. Use the generated hero background image from frontend/public/assets/generated/hero-automotive.dim_1920x1080.png as background or overlay. Add animated automotive-themed visual effects (circuit-board or HUD overlay)."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render the Hero component as the first section of the portfolio page."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Create Professional Summary section with full text and highlighted key stats",
+      "acceptanceCriteria": [
+        "Summary section displays the full paragraph text.",
+        "Key stats (3 years, 35%) are visually emphasized (e.g., highlighted numbers or animated counters)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Summary.tsx",
+          "operation": "create",
+          "description": "Create Summary component displaying the exact text: 'Results-driven Software Test Engineer specializing in Automotive ECU Validation and Automation Testing with 3 years of experience at KPIT Technologies. Proficient in Python-based test automation, ECU testing, and diagnostic protocol validation (UDS, TCP/IP, Ethernet). Recognized for reducing manual testing effort by 35% through automation and ensuring First Time Right delivery. Adept at collaborating with cross-functional teams to deliver high-quality, defect-free software solutions.' Highlight '3 years' and '35%' with styled callouts or animated counters."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render the Summary component after the Hero section."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Create Skills section organized into six categories with all skills rendered as tags and automotive-themed hover effects",
+      "acceptanceCriteria": [
+        "All six skill categories are displayed with their full skill lists.",
+        "Each skill is rendered as a chip/tag.",
+        "An automotive-themed visual (gauge or progress bar) appears on hover or as a decorative element."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Skills.tsx",
+          "operation": "create",
+          "description": "Create Skills component organized into six labeled categories: (1) Programming & Automation: Python, Test Automation Frameworks; (2) Automotive & ECU Tools: ECU Test Tool, INCA, Trace32 Debugger, E-Sys Tool, ZEDIS (BMW Database), Test Guide; (3) Protocols & Communication: UDS, CAN, TCP/IP, UDP, Ethernet; (4) Testing & CI/CD: Test Case Design & Execution, Defect Management, Root Cause Analysis, Continuous Integration; (5) Others: Wireshark, Agile/Scrum Methodology, Documentation & Reporting; (6) ALM / DevOps: Jira, CodeBeamer, GitHub, Confluence. Render each skill as a tag/chip. Add animated progress bar or radial gauge on hover (automotive speedometer theme). Use the generated circuit-board background image from frontend/public/assets/generated/skills-circuit.dim_1920x600.png as a subtle section background texture."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render the Skills component after the Summary section."
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Create Experience timeline with three KPIT roles in reverse chronological order, vertical layout, scroll animations, and automotive icons",
+      "acceptanceCriteria": [
+        "All three roles are displayed in a vertical timeline with correct dates and all bullet points.",
+        "Timeline entries animate into view on scroll.",
+        "Each timeline node uses an automotive/ECU-themed icon."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Experience.tsx",
+          "operation": "create",
+          "description": "Create Experience component with vertical timeline layout displaying three roles in reverse chronological order: (1) Engineer (01/2024 – Current) – BMW IP Next SW Testing with all 8 bullet points; (2) Trainee Engineer (01/2023 – 01/2024) – BMW IP Next SW Testing with 2 bullet points; (3) Intern (07/2022 – 01/2023) – KPIT Pune with 2 bullet points. Add scroll-triggered entry animations. Use car/ECU-themed icons for each timeline node."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render the Experience component after the Skills section."
+        }
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "summary": "Create Education section displaying two entries as styled cards",
+      "acceptanceCriteria": [
+        "Both education entries are displayed with institution name, degree/level, and year.",
+        "Entries are displayed as styled cards."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Education.tsx",
+          "operation": "create",
+          "description": "Create Education component displaying two styled card entries: (1) Bachelor of Technology: Computer Engineering (06/2022) – Dr. Babasaheb Ambedkar Technological University, Raigad, MH, IN; (2) HSC: Science (05/2018) – Jai Hind Et's Zulal Bhilajirao Patil College, Dhule, MH."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render the Education component after the Experience section."
+        }
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "summary": "Create Certifications & Awards section with three items using trophy/badge icons and styled highlights",
+      "acceptanceCriteria": [
+        "All three certifications/awards are displayed with their full names.",
+        "Each item features a trophy or badge icon with a styled highlight or glow."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Certifications.tsx",
+          "operation": "create",
+          "description": "Create Certifications component displaying three items with trophy/badge icons and highlight/glow effects: (1) Python Certificate from Udemy – 'The Python Bible | Everything You Need to Program in Python'; (2) Distinguished Contributor Award; (3) First Time Right Champion Award."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render the Certifications component after the Education section."
+        }
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "summary": "Create Languages section displaying three language proficiency entries with visual gauges",
+      "acceptanceCriteria": [
+        "All three languages are listed with their proficiency levels.",
+        "Proficiency is visually represented with a bar or gauge."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Languages.tsx",
+          "operation": "create",
+          "description": "Create Languages component displaying three proficiency entries with styled bars or circular gauges: (1) Marathi – First Language / Native; (2) English – B2 Upper Intermediate; (3) Hindi – B2 Upper Intermediate."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render the Languages component after the Certifications section."
+        }
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "summary": "Apply cohesive automotive-tech dark theme, add sticky navigation with smooth scrolling, and implement dynamic automotive elements",
+      "acceptanceCriteria": [
+        "Site uses a dark base with amber/orange and silver accents throughout.",
+        "A sticky navigation bar links to all sections with smooth scrolling.",
+        "Automotive-inspired animated elements (speedometer widget, circuit-board particles) are present.",
+        "All major sections reveal with scroll-triggered animations.",
+        "Typography uses a technical/monospace font for labels and a clean sans-serif for body."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Apply automotive-tech dark theme: dark charcoal/near-black base (#0d0d0d or similar), neon amber/orange accents (#FF6B00 or similar), steel silver accents. Define typography: monospace or technical sans-serif for code/technical terms, clean geometric sans-serif for body text. Add CSS for scroll-triggered reveal animations and particle/circuit-board background effects."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Extend Tailwind theme with automotive dark color palette (charcoal base, neon amber/orange #FF6B00, steel silver), custom fonts (technical/monospace for labels, geometric sans-serif for body), and custom animation utilities for scroll reveals and speedometer needle."
+        },
+        {
+          "path": "frontend/src/components/Navigation.tsx",
+          "operation": "create",
+          "description": "Create sticky top navigation bar with smooth-scroll links to all sections: Hero, Summary, Skills, Experience, Education, Certifications, Languages. Style with dark automotive theme and amber accents."
+        },
+        {
+          "path": "frontend/src/components/SpeedometerWidget.tsx",
+          "operation": "create",
+          "description": "Create animated speedometer or tachometer needle widget for display in hero or sidebar, using automotive-tech styling with neon amber needle and dark background."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render the Navigation component at the top. Import and place the SpeedometerWidget in hero or sidebar. Ensure all section components are wired in order: Hero, Summary, Skills, Experience, Education, Certifications, Languages."
+        }
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "summary": "Render generated hero background, skills background, and portfolio logo/favicon as static assets",
+      "acceptanceCriteria": [
+        "Hero section uses hero-automotive.png as the background or overlay.",
+        "Skills section uses skills-circuit.png as a subtle background texture.",
+        "The site logo/favicon uses portfolio-logo.png."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/index.html",
+          "operation": "modify",
+          "description": "Update favicon link to reference frontend/public/assets/generated/portfolio-logo.dim_256x256.png."
+        },
+        {
+          "path": "frontend/src/components/Hero.tsx",
+          "operation": "modify",
+          "description": "Ensure Hero component references the generated hero background image at frontend/public/assets/generated/hero-automotive.dim_1920x1080.png as background or overlay."
+        },
+        {
+          "path": "frontend/src/components/Skills.tsx",
+          "operation": "modify",
+          "description": "Ensure Skills component references the generated circuit-board background image at frontend/public/assets/generated/skills-circuit.dim_1920x600.png as a subtle section background texture."
+        }
+      ]
+    }
+  ]
+}

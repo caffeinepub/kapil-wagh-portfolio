@@ -1,0 +1,18 @@
+{
+  "frontend/index.html": "HTML entry point with updated title, favicon pointing to the generated portfolio logo, and Google Fonts imports for Orbitron, Inter, and JetBrains Mono.",
+  "frontend/src/index.css": "Complete automotive dark theme CSS with OKLCH color tokens, custom animations (needle sweep, pulse, glow), scroll-reveal classes, circuit-board pattern, skill tag hover effects, and scrollbar styling.",
+  "frontend/tailwind.config.js": "Extended Tailwind config with Orbitron/Inter/JetBrains Mono font families, amber/silver/charcoal color tokens, custom box shadows, and fade-in animations.",
+  "frontend/src/hooks/useQueries.ts": "Empty placeholder file since this is a static portfolio with no backend queries needed.",
+  "frontend/src/components/Navigation.tsx": "Sticky top navigation bar with smooth-scroll links to all sections, active section highlighting, mobile hamburger menu, and automotive amber/dark styling.",
+  "frontend/src/components/SpeedometerWidget.tsx": "Animated SVG speedometer/tachometer widget with needle sweep animation, tick marks, and amber glow effects that triggers on scroll intersection.",
+  "frontend/src/components/ParticleCanvas.tsx": "Canvas-based particle animation component rendering circuit-board-style connected dots with amber glow effects for the hero background.",
+  "frontend/src/components/Hero.tsx": "Full-screen hero section with typewriter title animation, contact info badges, LinkedIn link, automotive background image overlay, particle canvas, and speedometer widget with stat badges.",
+  "frontend/src/components/Summary.tsx": "Professional summary section with full resume text, highlighted key stats (3 years, 35%), animated count-up stat counters, and scroll-reveal animations.",
+  "frontend/src/components/Skills.tsx": "Skills section with six categorized skill groups rendered as interactive tags, circuit-board background texture, hover gauge bars, and scroll-reveal card animations.",
+  "frontend/src/components/Experience.tsx": "Vertical timeline experience section with three KPIT roles, animated entry on scroll, automotive ECU-themed icons, current role glow effect, and all bullet points.",
+  "frontend/src/components/Education.tsx": "Education section displaying two entries (B.Tech and HSC) as styled cards with institution, degree, location, and year details.",
+  "frontend/src/components/Certifications.tsx": "Certifications and awards section with three items featuring trophy/badge icons, amber glow hover effects, and gradient card backgrounds.",
+  "frontend/src/components/Languages.tsx": "Languages section displaying three language proficiency entries with animated progress bars that fill on scroll intersection.",
+  "frontend/src/components/Footer.tsx": "Footer with brand logo, quick contact links, copyright year, and caffeine.ai attribution with UTM tracking.",
+  "frontend/src/App.tsx": "Main app component composing all portfolio sections in order: Navigation, Hero, Summary, Skills, Experience, Education, Certifications, Languages, and Footer."
+}
